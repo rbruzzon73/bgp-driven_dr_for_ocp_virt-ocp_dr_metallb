@@ -1,14 +1,4 @@
 apiVersion: metallb.io/v1beta1
-kind: BFDProfile
-metadata:
-  name: bfd-profile
-  namespace: metallb-system
-spec:
-  receiveInterval: 300
-  transmitInterval: 300
-  detectMultiplier: 3
-[root@dr-ocp-bastion-server ocp-dr-metalLB]# cat ocp-dr-metalLB-bgpadvertisements-bgp-adv-rtr-dr.yaml
-apiVersion: metallb.io/v1beta1
 kind: BGPAdvertisement
 metadata:
   name: bgp-adv-rtr-dr
